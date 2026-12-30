@@ -22,8 +22,8 @@ React 18, TypeScript, Vite, Tailwind CSS, Radix UI Dialog and Lucide icons.
 You need Node.js 20 or later.
 
 ```bash
-git clone https://github.com/shakilkhan1414/larder-lather-landingpage.git
-cd larder-lather-landingpage
+git clone https://github.com/shakilkhan1414/larder-lather-landingpage-react.git
+cd larder-lather-landingpage-react
 npm install
 npm run dev
 ```
