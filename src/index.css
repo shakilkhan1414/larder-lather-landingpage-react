@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+    scrollbar-color: #34d399 #04130f;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    @apply bg-ink-950 font-sans text-white antialiased;
+  }
+
+  ::selection {
+    background: #34d399;
+    color: #04130f;
+  }
+
+  :focus-visible {
+    outline: 2px solid #facc15;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .text-brand-gradient {
+    @apply bg-gradient-to-r from-emerald-400 via-lime-300 to-amber-300 bg-clip-text text-transparent;
+  }
+
+  .btn-brand {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-lime-300 font-semibold text-ink-950 transition duration-300 hover:shadow-xl hover:shadow-emerald-500/30 motion-safe:hover:scale-105;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border-2 border-white/40 bg-white/10 px-5 py-3.5 text-base text-white transition-colors duration-300 hover:border-white/60 focus-visible:border-white;
+  }
+
+  .field:user-invalid {
+    @apply border-amber-300;
+  }
+}
